@@ -29,4 +29,4 @@
 | [Knowora AI](https://github.com/PremDas43/Knowora-AI) · [Live](https://knowora-ai-fullstack.vercel.app/) | Company chatbots that answer from uploaded documents | Next.js, TypeScript, Gemini, MongoDB |
 | [LinkLaunch.AI](https://www.linklaunch.ai/) (client work) | AI resume builder with manual editing | React, Node.js, ChatGPT API |
 
-📂 Older work: [github.com/PremShakti](https://github.com/PremShakti)
+> ℹ️ This is my new GitHub account. My previous account (PremShakti) is no longer accessible.
